@@ -1,0 +1,38 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.pem
+*.pfx
+secrets/
+
+# Runtime data, local certificates and backups
+/.local/
+/data/
+/backups/
+*.dump
+*.sql.gz
+*.log
+
+# Go build and test output
+/bin/
+*.exe
+*.test
+coverage.out
+
+# JavaScript and Next.js output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Developer tools and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
